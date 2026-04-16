@@ -1,0 +1,11 @@
+com\chatsphere\api\auth\dto\AuthResponse.class
+com\chatsphere\api\auth\repository\AppUserRepository.class
+com\chatsphere\api\auth\service\InMemoryAuthService.class
+com\chatsphere\api\health\HealthController.class
+com\chatsphere\api\auth\dto\LoginRequest.class
+com\chatsphere\api\auth\dto\UserDto.class
+com\chatsphere\api\ChatsphereApiApplication.class
+com\chatsphere\api\auth\AuthController.class
+com\chatsphere\api\auth\model\AppUser.class
+com\chatsphere\api\config\SecurityConfig.class
+com\chatsphere\api\auth\dto\RegisterRequest.class

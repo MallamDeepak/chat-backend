@@ -1,0 +1,6 @@
+#FileLock
+#Wed Apr 01 16:13:05 IST 2026
+hostName=192.168.1.42
+id=19d48a3b9e29d19202f3126fcf17dd08cd25d5be511
+method=file
+server=192.168.1.42\:60927
